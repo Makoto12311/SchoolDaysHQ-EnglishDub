@@ -20,6 +20,8 @@ A standalone English voice mod for **School Days HQ** by **Makoto12311**, backpo
 
 ## Installation & Usage
 
+📥[Download Game File via MediaFire](https://www.mediafire.com/file/0nuhwyjuyr56fkd/vndrive01.rar/file)
+
 1. Download **`School_Days_HQ_English_Dub_Mod.7z`** from the **Releases** tab on the right.
 2. Make sure **School Days HQ** (`SCHOOLDAYS HQ.exe` and/or `iblue`) is completely closed.
 3. Extract all files (`Voice00`–`VOICE05`, `Swap_Voice_Language.bat`, and `README.txt`) directly into your **main School Days HQ folder** (the root directory where `SCHOOLDAYS HQ.exe` and the `Packs` folder sit—**do not** place them inside `Packs`).
